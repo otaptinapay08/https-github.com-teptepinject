@@ -1,6 +1,6 @@
 --RELOAD GUI
 if game.CoreGui:FindFirstChild("SysBroker") then
-	game:GetService("StarterGui"):SetCore("SendNotification", {Title = "JIAOZI",Text = "GUI Already loaded, rejoin to re-execute",Duration = 5;})
+	game:GetService("StarterGui"):SetCore("SendNotification", {Title = "TEPTEP",Text = "GUI Already loaded, rejoin to re-execute",Duration = 5;})
 	return
 end
 local version = 2
@@ -412,7 +412,7 @@ TitleBarLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
 TitleBarLabel.BorderSizePixel = 0
 TitleBarLabel.Size = UDim2.new(1, 0, 0, 30)
 TitleBarLabel.Font = Enum.Font.Unknown
-TitleBarLabel.Text = "╭∩╮( ＾◡＾)╭∩╮ JIAOZI"
+TitleBarLabel.Text = "╭∩╮( ＾◡＾)╭∩╮ TEPTEP"
 TitleBarLabel.TextColor3 = Color3.fromRGB(227, 5, 5)
 TitleBarLabel.TextScaled = true
 TitleBarLabel.TextSize = 14.000
